@@ -68,7 +68,7 @@ const projects: Project[] = [
     ],
     tags: ['C++', 'Data Structures', 'Algorithms', 'OOP', 'STL'],
     demo: "https://github.com/chaudharysaurab",
-    image: "public/assets/projects/dsa.jpg.png"
+    image: "/assets/projects/dsa.jpg.png"
   },
   {
     title: 'Café Website – Hosted on AWS Cloud Platform',
@@ -83,7 +83,7 @@ const projects: Project[] = [
     ],
     tags: ['AWS', 'Cloud Computing', 'HTML', 'CSS', 'JavaScript'],
     github: 'https://github.com/chaudharysaurab',
-    image: "public/assets/projects/cafe.png.png"
+    image: "/assets/projects/cafe.png.png"
   },
   {
     title: 'Patent-Tracker',
@@ -99,7 +99,7 @@ const projects: Project[] = [
     ],
     tags: ['HTML', 'CSS', 'JavaScript', 'Firebase', 'Cloud Computing'],
     github: 'https://github.com/chaudharysaurab',
-    image: "public/assets/projects/patent_tracker.png.png"
+    image: "/assets/projects/patent_tracker.png.png"
   },
 ];
 
