@@ -1,0 +1,176 @@
+[33mcommit 69c8837f0c16350d55b555d55879eec7b468cb49[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: prashant <baralprashant09@gmail.com>
+Date:   Wed Feb 11 10:51:32 2026 +0530
+
+     some changes in resume , skills, and terminal
+
+[33mcommit 4a3149ddd1a36003e0568081d16fb983cdf1cc08[m
+Author: prashant <baralprashant09@gmail.com>
+Date:   Wed Feb 11 01:41:30 2026 +0530
+
+     updated the changes in the projects , andcertificates section , and also added terminal feature
+
+[33mcommit 7be2da5f2115e06524be523e78a7ce8a4944b9bb[m
+Author: prashant <baralprashant09@gmail.com>
+Date:   Tue Feb 10 10:35:01 2026 +0530
+
+    Updated the portfolio page entirely
+
+[33mcommit 2d4b7017084737e04d1262d8ab0227b915410956[m
+Author: prashant <baralprashant09@gmail.com>
+Date:   Tue Feb 10 10:26:52 2026 +0530
+
+    Updated the portfolio page entirely
+
+[33mcommit 97d72a1b7da3e7017092b90f14200b8f83138615[m[33m ([m[1;32mmaster[m[33m)[m
+Author: prashant <baralprashant09@gmail.com>
+Date:   Wed Jan 28 15:12:03 2026 +0530
+
+    added analytics button
+
+[33mcommit fd814f1f8ceec047a2eebd6ebcb98ae711bf8f13[m
+Author: prashant <baralprashant09@gmail.com>
+Date:   Wed Jan 28 08:21:40 2026 +0530
+
+    updated favicon and some index
+
+[33mcommit 9f6d8e85cfb809b0a81ab29dfbfe0edbcb52dee4[m
+Author: prashant <baralprashant09@gmail.com>
+Date:   Tue Jan 27 12:03:12 2026 +0530
+
+    added favicon
+
+[33mcommit 8c4f7b35b539cc85b9247121e65a2ca94e44f7e9[m
+Author: prashant <baralprashant09@gmail.com>
+Date:   Tue Jan 27 11:49:33 2026 +0530
+
+    Major portfolio update: certificates, projects, and UI improvements
+    
+    - Add certificate gallery with 10 certificates (NPTEL, Coursera, Udemy)
+    - Update projects section with real projects (Ames Housing, EV Analysis, FastAPI Todo)
+    - Redesign blog section with project-related posts
+    - Remove old components (ChatBox, LandingIntro, ImageWithFallback)
+    - Add certificate images to public folder
+    - Improve overall UI and styling
+    - Add fonts and Sigma components
+
+[33mcommit bcb238f99d382e960a231cd75f04d514a4115382[m
+Author: prashant <baralprashant09@gmail.com>
+Date:   Sun Jan 25 21:45:51 2026 +0530
+
+    fixed the build
+
+[33mcommit c9f61dd10652faebd48fff1874619daf865d624b[m
+Author: prashant <baralprashant09@gmail.com>
+Date:   Sun Jan 25 21:16:55 2026 +0530
+
+    Added new pages and fix all of the things
+
+[33mcommit 49d4022af58dca19e932e7ea671cd24e68815fb3[m
+Author: prashant <baralprashant09@gmail.com>
+Date:   Sat Jan 10 11:24:42 2026 +0530
+
+     fix the font.css problem
+
+[33mcommit 44f7ce34f6f5cebbde1a506976879ece77cd2a55[m
+Author: prashant <baralprashant09@gmail.com>
+Date:   Sat Jan 10 11:05:23 2026 +0530
+
+    Add index.html and main.tsx entry point
+
+[33mcommit 0c29940017507162e923499fbf93ccf9824a172b[m
+Author: prashant <baralprashant09@gmail.com>
+Date:   Sat Jan 10 10:57:01 2026 +0530
+
+    Add netlify.toml for routing
+
+[33mcommit 2b858b7b7848cab22db2ac6fb142dd6d748a9737[m
+Author: prashant <baralprashant09@gmail.com>
+Date:   Sat Jan 10 10:50:38 2026 +0530
+
+    Portfolio redesign with new React structure
+
+[33mcommit 7690ebb9df0f8a99049c18b6e435a0a0e2aa87f4[m
+Merge: 2179241 2937bb1
+Author: Prashant-Baral <baralprashant09@gmail.com>
+Date:   Sun Nov 23 17:51:03 2025 +0530
+
+    asd
+
+[33mcommit 2179241844a1316bb9d3e3f64610d6189658197c[m
+Author: Prashant-Baral <baralprashant09@gmail.com>
+Date:   Sun Nov 23 17:47:41 2025 +0530
+
+    updated the blogs portal
+
+[33mcommit 2937bb17dbe122e2db2f55cdade6ec96d74fcb70[m
+Author: Prashant <baralprashant09@gmail.com>
+Date:   Sun Nov 23 12:15:13 2025 +0000
+
+    Create Projects “project-1”
+
+[33mcommit 59a0aa7878d5ed190c0041e5852db02f5cd14c7c[m
+Author: Prashant <baralprashant09@gmail.com>
+Date:   Sun Nov 23 12:13:14 2025 +0000
+
+    Create Blog Posts “2025-11-23-lorum-ipsum-1”
+
+[33mcommit fa91a23e9f87791589071e31422d482b7085ebab[m
+Author: Prashant <baralprashant09@gmail.com>
+Date:   Sun Nov 23 12:11:48 2025 +0000
+
+    Create Blog Posts “2025-11-23-lorum-ipsum”
+
+[33mcommit 3b9a89653338babaf17a228c15a65e49d89cdbbe[m
+Author: Prashant-Baral <baralprashant09@gmail.com>
+Date:   Sun Nov 23 17:38:44 2025 +0530
+
+    Fix the loading section error of the admin cms
+
+[33mcommit f057704f13e199cf8ba77ee621019669a1c77150[m
+Author: Prashant-Baral <baralprashant09@gmail.com>
+Date:   Sun Nov 23 17:32:27 2025 +0530
+
+    Fix Netlify CMS admin panel authentication and remove duplicate scripts
+
+[33mcommit 9e2711d2846d86fa8462ddd50be904b4040add68[m
+Author: Prashant-Baral <baralprashant09@gmail.com>
+Date:   Sun Nov 23 17:21:12 2025 +0530
+
+    fixed the main index
+
+[33mcommit 64f68f029ae3a8838e1219159776722c7a614306[m
+Author: Prashant-Baral <baralprashant09@gmail.com>
+Date:   Sun Nov 23 17:11:35 2025 +0530
+
+    Fix admin config.yml redirect issue
+
+[33mcommit 64230f62107ca98719468d16ce5ace7fb1acdbed[m
+Author: Prashant-Baral <baralprashant09@gmail.com>
+Date:   Sun Nov 23 17:06:22 2025 +0530
+
+    Add Netlify CMS config
+
+[33mcommit 4ef11da4c0ef97ea540390eafe6fcf61edfb5095[m
+Author: Prashant-Baral <baralprashant09@gmail.com>
+Date:   Sun Nov 23 14:32:47 2025 +0530
+
+    Fixed config.yml
+
+[33mcommit 73ebf948d78c7f331e2130ed6326477e6661b94e[m
+Author: Prashant-Baral <136539378+Prashant-Baral@users.noreply.github.com>
+Date:   Sun Nov 23 14:28:29 2025 +0530
+
+    Add greeting to README file
+
+[33mcommit 365fce23a3d2ef163d4ad39cfab99b87080112af[m
+Author: Prashant-Baral <baralprashant09@gmail.com>
+Date:   Sun Nov 23 14:23:49 2025 +0530
+
+    Added Identity widget to main page
+
+[33mcommit d82324a877fddb1e7b78a1648df7beb2d81c2e1e[m
+Author: Prashant-Baral <baralprashant09@gmail.com>
+Date:   Sun Nov 23 13:45:14 2025 +0530
+
+    Initial portfolio setup
